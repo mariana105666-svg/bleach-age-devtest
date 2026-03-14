@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "radon.bleach_age.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "bleach_age.refmap.json",
+  "mixins": [
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

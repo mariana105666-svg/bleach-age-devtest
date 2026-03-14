@@ -1,0 +1,16 @@
+{
+    "bloodline.bleach_age.human": "Human",
+    "bloodline.bleach_age.hollow": "Hollow",
+    "bloodline.bleach_age.quincy": "Quincy",
+    "bloodline.bleach_age.reaper": "Reaper",
+    "chat.bleach_age.bloodline.rolled": "Your blood awakens your are: %s",
+    "chat.bleach_age.bloodline.potential": "Your blood holds potential for: %s",
+    "key.category.bleach_age": "Bleach Age",
+    "key.bleach_age.open_bleach_menu": "Open Bleach Menu",
+    "gui.bleach_age.info.title": "Bleach Info",
+    "gui.bleach_age.info.dimension": "Dimension: ",
+    "gui.bleach_age.info.bloodline": "Bloodline: ",
+    "gui.bleach_age.info.potential": "Potential: ",
+    "gui.bleach_age.info.all_bloodlines": "All Bloodlines: ",
+    "entity.bleach_age.hollow": "Hollow"
+}
